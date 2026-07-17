@@ -1,20 +1,29 @@
 .header {
     background-color: #c56ac482;
-    padding:0.1rem;
+    padding:1rem;
     font-size: 1.5rem;
     letter-spacing: 1px;
     line-height: 1.5;
     box-shadow: 0 2px 4px rgba(233, 136, 197, 0.599);
+    background-image: none;
+    backdrop-filter: blur(20px); 
+    -webkit-backdrop-filter: blur(20px);
+    width: 100%;
+    box-sizing: border-box;
+    
 }
 nav ul {
     display: flex;
-    justify-content: center;
+    justify-content:center;
     gap: 5rem;
     list-style: none;
+    padding:0;
+    margin:0;
+    width:100%;
 }
 nav a {
     display: inline-block;
-    font-family: lucida handwriting, cursive;
+    font-family: playfair display, cursive;
     text-decoration: none;
     color: #af0679;
     font-weight: bold;
@@ -22,8 +31,9 @@ nav a {
 nav a::before {
     content: "🐾";
     opacity: 0;
-    margin-right: 6px;
+    margin-right:6px;
     transition: opacity 0.3s ease;
+    position: relative;
 }
 nav a:hover {
     color: #59032e;
@@ -38,7 +48,20 @@ body {
     background-color: #edb4e7b6;
     margin: 0;
     padding: 0;
-    background-image: url("../images/cats.png");
-    background-repeat:repeat;
+    color: #701844;
+    font-family: 'playfair display', cursive;
 }
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center; 
+}
+main ul {
+    display: inline-block;
+    text-align: left;
+}
+
+
 
