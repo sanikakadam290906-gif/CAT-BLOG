@@ -23,7 +23,7 @@ nav ul {
 }
 nav a {
     display: inline-block;
-    font-family: playfair display, cursive;
+    font-family: 'Playfair Display', Georgia, serif;
     text-decoration: none;
     color: #af0679;
     font-weight: bold;
@@ -49,7 +49,7 @@ body {
     margin: 0;
     padding: 0;
     color: #701844;
-    font-family: 'playfair display', cursive;
+    font-family: 'Playfair Display', Georgia, serif;
 }
 main {
     max-width: 800px;
