@@ -1,0 +1,44 @@
+.header {
+    background-color: #c56ac482;
+    padding:0.1rem;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    box-shadow: 0 2px 4px rgba(233, 136, 197, 0.599);
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    list-style: none;
+}
+nav a {
+    display: inline-block;
+    font-family: lucida handwriting, cursive;
+    text-decoration: none;
+    color: #af0679;
+    font-weight: bold;
+}
+nav a::before {
+    content: "🐾";
+    opacity: 0;
+    margin-right: 6px;
+    transition: opacity 0.3s ease;
+}
+nav a:hover {
+    color: #59032e;
+    transform: scale(1.1) ;
+    transition: transform 0.3s ease;
+    
+}
+nav a:hover::before {
+    opacity: 1;
+}
+body {
+    background-color: #edb4e7b6;
+    margin: 0;
+    padding: 0;
+    background-image: url("../images/cats.png");
+    background-repeat:repeat;
+}
+
